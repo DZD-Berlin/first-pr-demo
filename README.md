@@ -13,4 +13,4 @@ Dieses Projekt wurde erstellt um den GitHub Workflow kennenzulernen:
 
 ## Mitmachen
 
-Verbesserungsvorschläge sind willkomen!
+Verbesserungsvorschläge sind willkommen!
